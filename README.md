@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Desarrollador%20de%20Software;Apasionado%20por%20Bases%20de%20Datos;Full%20Stack%20en%20formación;Amante%20de%20la%20optimización%20y%20arquitectura%20de%20sistemas;Siempre%20aprendiendo%20nuevas%20tecnologías;Explora%20mis%20proyectos%20👀;Hablemos%20de%20código%20💬&font=Fira%20Code&center=true&width=520&height=45">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Ingeniero%20de%20Sistemas;Desarrollador%20de%20Software;Apasionado%20por%20Bases%20de%20Datos;Full%20Stack%20en%20formación;Amante%20de%20la%20optimización%20y%20arquitectura%20de%20sistemas;Siempre%20aprendiendo%20nuevas%20tecnologías;Explora%20mis%20proyectos%20👀;Hablemos%20de%20código%20💬&font=Fira%20Code&center=true&width=520&height=45">
   </a>
 </p>
 

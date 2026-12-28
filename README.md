@@ -13,11 +13,10 @@
   </a>
 </p>
 
-<hr>
-
 <div align="Center">
 <h1>Skills</h1>
 </div>
+<br>
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,kotlin,html,css,js,obsidian,mysql,postgres,sqlite,vscode,vscodium,visualstudio,androidstudio,docker,git,github,astro,bash,rust" />

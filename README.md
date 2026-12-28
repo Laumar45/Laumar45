@@ -3,13 +3,13 @@
 </div>
 
 <h3 align="center">
-  Hola, Soy Laumar
+  HI, I'm Laumar
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=System%20Engineer;Desarrollador%20de%20Software;AI%20Full%20Stack%20Developer;Siempre%20aprendiendo%20nuevas%20tecnologías%20💬&font=Fira%20Code&center=true&width=520&height=45">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=System%20Engineer;AI%20Full%20Stack%20Developer;Always%20Learning%20💬&font=Fira%20Code&center=true&width=520&height=45">
   </a>
 </p>
 
